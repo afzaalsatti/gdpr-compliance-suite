@@ -1,0 +1,179 @@
+{
+  "name": "gdpr-compliance-checker",
+  "displayName": "GDPR & DSGVO Checker \u2013 Privacy Linter for Cookies, PII & Consent",
+  "description": "Find GDPR problems while you code: tracking without consent, Google Fonts, PII in logs, pre-ticked consent, weak password hashing and Art. 9 data. Generates RoPA, privacy policy, Impressum and a cookie banner.",
+  "version": "1.2.0",
+  "publisher": "gdpr-suite",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Linters",
+    "Other"
+  ],
+  "keywords": [
+    "gdpr",
+    "dsgvo",
+    "rgpd",
+    "privacy",
+    "data protection",
+    "datenschutz",
+    "cookies",
+    "cookie banner",
+    "consent",
+    "eprivacy",
+    "tddsg",
+    "tdddg",
+    "pii",
+    "personal data",
+    "google fonts",
+    "tracking",
+    "analytics",
+    "compliance",
+    "privacy by design",
+    "ropa",
+    "impressum",
+    "linter",
+    "security",
+    "cursor",
+    "pre-ticked",
+    "logging",
+    "data inventory",
+    "art 30",
+    "privacy policy",
+    "legal"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "gdpr.scanWorkspace",
+        "title": "%cmd.scanWorkspace%",
+        "category": "GDPR",
+        "icon": "$(shield)"
+      },
+      {
+        "command": "gdpr.scanFile",
+        "title": "%cmd.scanFile%",
+        "category": "GDPR"
+      },
+      {
+        "command": "gdpr.dataInventory",
+        "title": "%cmd.dataInventory%",
+        "category": "GDPR"
+      },
+      {
+        "command": "gdpr.privacyPolicy",
+        "title": "%cmd.privacyPolicy%",
+        "category": "GDPR"
+      },
+      {
+        "command": "gdpr.cookieBanner",
+        "title": "%cmd.cookieBanner%",
+        "category": "GDPR"
+      },
+      {
+        "command": "gdpr.impressum",
+        "title": "%cmd.impressum%",
+        "category": "GDPR"
+      },
+      {
+        "command": "gdpr.dsar",
+        "title": "%cmd.dsar%",
+        "category": "GDPR"
+      },
+      {
+        "command": "gdpr.clear",
+        "title": "%cmd.clear%",
+        "category": "GDPR"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "gdpr.scanFile",
+          "group": "9_gdpr"
+        }
+      ],
+      "explorer/context": [
+        {
+          "command": "gdpr.scanWorkspace",
+          "group": "9_gdpr"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "%cfg.title%",
+      "properties": {
+        "gdpr.enable": {
+          "type": "boolean",
+          "default": true,
+          "description": "%cfg.enable%"
+        },
+        "gdpr.minSeverity": {
+          "type": "string",
+          "enum": [
+            "critical",
+            "high",
+            "medium",
+            "low",
+            "info"
+          ],
+          "default": "low",
+          "description": "%cfg.minSeverity%"
+        },
+        "gdpr.analyzeOnType": {
+          "type": "boolean",
+          "default": true,
+          "description": "%cfg.analyzeOnType%"
+        },
+        "gdpr.exclude": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [
+            "**/*.min.js",
+            "**/*.map",
+            "**/package-lock.json",
+            "**/yarn.lock",
+            "**/pnpm-lock.yaml",
+            "**/test/**",
+            "**/tests/**",
+            "**/__tests__/**",
+            "**/*.test.*",
+            "**/*.spec.*"
+          ],
+          "description": "%cfg.exclude%"
+        },
+        "gdpr.maxFiles": {
+          "type": "number",
+          "default": 5000,
+          "description": "%cfg.maxFiles%"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "package": "npx --yes @vscode/vsce package --allow-missing-repository",
+    "publish:vscode": "npx --yes @vscode/vsce publish",
+    "publish:openvsx": "npx --yes ovsx publish -p $OVSX_PAT"
+  },
+  "galleryBanner": {
+    "color": "#0e4a55",
+    "theme": "dark"
+  },
+  "qna": false,
+  "pricing": "Free",
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": true
+  }
+}

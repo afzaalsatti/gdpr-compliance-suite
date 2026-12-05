@@ -1,0 +1,12 @@
+node_modules/
+vscode-extension/*.vsix
+/gdpr-chrome-extension.zip
+gdpr-report.md
+.DS_Store
+
+# secrets / local config
+.env
+.env.*
+*.pem
+*.key
+.claude/

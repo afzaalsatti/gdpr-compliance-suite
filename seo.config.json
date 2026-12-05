@@ -1,0 +1,26 @@
+{
+  "siteUrl": "https://gdpr-check.example.com",
+  "siteName": "GDPR Check",
+  "githubRepo": "",
+  "chromeWebStoreUrl": "",
+  "vscodeMarketplaceUrl": "",
+  "openVsxUrl": "",
+  "twitterHandle": "",
+  "operator": {
+    "name": "",
+    "address": "",
+    "email": "",
+    "phone": "",
+    "representative": "",
+    "register": "",
+    "vatId": "",
+    "responsible": "",
+    "dpo": "",
+    "hosting": "",
+    "hostingCountry": "DE",
+    "hostingLogs": "",
+    "authority": "",
+    "securityContact": ""
+  },
+  "_operatorHelp": "Fill \"operator\" before going live: it feeds the legal notice (Impressum), the privacy policy and /.well-known/security.txt."
+}

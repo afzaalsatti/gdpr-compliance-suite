@@ -1,0 +1,29 @@
+{
+  "name": "GDPR Check",
+  "short_name": "GDPR Check",
+  "description": "Scan your whole website for GDPR problems: trackers before consent, cookies, Google Fonts, Consent Mode v2. Then create the cookie policy. Free, no signup.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0e4a55",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

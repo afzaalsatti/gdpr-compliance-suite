@@ -1,0 +1,33 @@
+# Project CI: unit tests, lint, site build, browser end-to-end tests (flows, WCAG 2.2 AA, SEO) and packaging.
+name: CI
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm }
+      - name: Install (no install scripts from dependencies)
+        run: npm ci --ignore-scripts
+      - name: Dependency audit
+        run: npm audit --audit-level=high
+      - run: npm test
+      - run: npm run lint
+      - name: Security tests (SSRF, traversal, headers, limits, injection, ReDoS)
+        run: npm run test:security
+      - name: End-to-end tests (Chrome is preinstalled on ubuntu-latest)
+        run: npm run e2e
+        env: { CHROME_PATH: /usr/bin/google-chrome }
+      - name: Package extensions
+        run: |
+          npm run package:vscode
+          npm run package:chrome
+      - uses: actions/upload-artifact@v4
+        with: { name: packages, path: dist/ }

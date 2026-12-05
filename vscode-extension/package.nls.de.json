@@ -1,0 +1,16 @@
+{
+  "cmd.scanWorkspace": "Arbeitsbereich prüfen",
+  "cmd.scanFile": "Aktuelle Datei prüfen",
+  "cmd.dataInventory": "Datenverzeichnis erstellen (Entwurf Art. 30)",
+  "cmd.privacyPolicy": "Vorlage Datenschutzerklärung erstellen",
+  "cmd.cookieBanner": "Cookie-Banner erstellen",
+  "cmd.impressum": "Impressum erstellen",
+  "cmd.dsar": "Vorlage Auskunftsersuchen erstellen",
+  "cmd.clear": "Befunde löschen",
+  "cfg.enable": "Dateien beim Öffnen und Bearbeiten automatisch prüfen.",
+  "cfg.minSeverity": "Niedrigste Schwere, die im Bereich „Probleme“ angezeigt wird.",
+  "cfg.analyzeOnType": "Während der Eingabe prüfen (verzögert). Sonst nur beim Öffnen und Speichern.",
+  "cfg.exclude": "Glob-Muster, die von der Prüfung ausgenommen sind (node_modules, dist, build, .git … sind immer ausgenommen).",
+  "cfg.maxFiles": "Maximale Anzahl Dateien pro Arbeitsbereich-Prüfung.",
+  "cfg.title": "DSGVO-Prüfung"
+}

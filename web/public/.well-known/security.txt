@@ -1,0 +1,5 @@
+# Contact: mailto:security@example.com  (set operator.securityContact in seo.config.json)
+Expires: 2027-06-02T01:01:40Z
+Preferred-Languages: en, de
+Canonical: https://gdpr-check.example.com/.well-known/security.txt
+Policy: https://gdpr-check.example.com/privacy/#p10

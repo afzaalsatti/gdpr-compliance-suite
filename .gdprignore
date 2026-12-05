@@ -1,0 +1,7 @@
+# Files excluded from `gdpr-check code` (glob patterns)
+core/test.js
+**/fixtures/**
+web/public/samples.js
+store/demo-site/
+tests/e2e.test.mjs
+tests/security.test.mjs

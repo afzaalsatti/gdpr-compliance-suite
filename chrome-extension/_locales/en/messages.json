@@ -1,0 +1,186 @@
+{
+  "appName": {
+    "message": "GDPR & Cookie Checker – Consent, Google Fonts, Trackers",
+    "description": "Extension name in the Chrome Web Store (max 75 chars)"
+  },
+  "appShortName": {
+    "message": "GDPR Check",
+    "description": "Short name"
+  },
+  "appDesc": {
+    "message": "Check any website for GDPR problems: trackers before consent, cookies, Google Fonts, YouTube embeds and non-EU transfers.",
+    "description": "Store short description (max 132 chars)"
+  },
+  "actionTitle": {
+    "message": "Check this page for GDPR problems",
+    "description": "Toolbar tooltip"
+  },
+  "rules": {
+    "message": "Rules"
+  },
+  "rulesTitle": {
+    "message": "Which rules to apply"
+  },
+  "rulesEU": {
+    "message": "EU rules"
+  },
+  "rulesDE": {
+    "message": "Germany and Austria"
+  },
+  "openTab": {
+    "message": "Open this report in a tab"
+  },
+  "scanAgain": {
+    "message": "Scan again"
+  },
+  "freshScan": {
+    "message": "Fresh scan"
+  },
+  "freshTitle": {
+    "message": "Deletes this site's cookies and storage, reloads it, and checks what loads before you consent"
+  },
+  "freshConfirm": {
+    "message": "Confirm (logs you out)"
+  },
+  "export": {
+    "message": "Export ▾"
+  },
+  "exportMd": {
+    "message": "Markdown report"
+  },
+  "exportJson": {
+    "message": "JSON"
+  },
+  "exportCopy": {
+    "message": "Copy Markdown"
+  },
+  "openSite": {
+    "message": "Open a website to check it."
+  },
+  "tabProblems": {
+    "message": "Problems"
+  },
+  "tabServices": {
+    "message": "Services"
+  },
+  "tabCookies": {
+    "message": "Cookies"
+  },
+  "tabServers": {
+    "message": "Servers"
+  },
+  "tabPassed": {
+    "message": "Passed"
+  },
+  "footer": {
+    "message": "Automated checks, not legal advice. For the cleanest fresh scan, allow the extension in Incognito."
+  },
+  "checking": {
+    "message": "Checking…"
+  },
+  "stillLoading": {
+    "message": "Page still loading, checking what is there so far…"
+  },
+  "noTab": {
+    "message": "No tab to scan."
+  },
+  "onlyWeb": {
+    "message": "Only websites (http or https) can be checked. Open a website, then click the icon again."
+  },
+  "clearing": {
+    "message": "Clearing site data and reloading…"
+  },
+  "waitLate": {
+    "message": "Page loaded — waiting for late scripts (4 s)…"
+  },
+  "modeFresh": {
+    "message": "Fresh visit, before any consent."
+  },
+  "modeSession": {
+    "message": "Your current session, so earlier consent may apply. Use Fresh scan for a clean check."
+  },
+  "noProblems": {
+    "message": "No problems found by the automated checks."
+  },
+  "noServices": {
+    "message": "No known third-party services detected."
+  },
+  "noCookies": {
+    "message": "No cookies found."
+  },
+  "noRequests": {
+    "message": "No third-party requests."
+  },
+  "noPassed": {
+    "message": "No passed checks yet."
+  },
+  "howToFix": {
+    "message": "How to fix: "
+  },
+  "copied": {
+    "message": "Markdown copied to clipboard."
+  },
+  "thService": {
+    "message": "Service"
+  },
+  "thCategory": {
+    "message": "Category"
+  },
+  "thVendor": {
+    "message": "Vendor"
+  },
+  "thTransfer": {
+    "message": "Transfer"
+  },
+  "thName": {
+    "message": "Name"
+  },
+  "thDomain": {
+    "message": "Domain"
+  },
+  "thExpires": {
+    "message": "Expires"
+  },
+  "thHost": {
+    "message": "Host"
+  },
+  "thReq": {
+    "message": "Req."
+  },
+  "session": {
+    "message": "session"
+  },
+  "days": {
+    "message": "d"
+  },
+  "errBlocked": {
+    "message": "Chrome does not let extensions read this page (browser pages, the Web Store, some PDFs). Open a normal website."
+  },
+  "errClosed": {
+    "message": "That tab was closed. Open the website again and rescan."
+  },
+  "errChanged": {
+    "message": "The page changed while scanning. Wait until it has loaded, then scan again."
+  },
+  "errFile": {
+    "message": "To scan local files, enable \"Allow access to file URLs\" for this extension in chrome://extensions."
+  },
+  "scanFailed": {
+    "message": "Scan failed: "
+  },
+  "sev_critical": {
+    "message": "Critical"
+  },
+  "sev_high": {
+    "message": "High"
+  },
+  "sev_medium": {
+    "message": "Medium"
+  },
+  "sev_low": {
+    "message": "Low"
+  },
+  "sev_info": {
+    "message": "Info"
+  }
+}

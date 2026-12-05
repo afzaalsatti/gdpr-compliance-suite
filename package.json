@@ -1,0 +1,38 @@
+{
+  "name": "gdpr-compliance-suite",
+  "version": "1.2.0",
+  "description": "GDPR compliance checker: Chrome extension, VS Code/Cursor extension, web app and CLI sharing one rule engine.",
+  "license": "MIT",
+  "private": true,
+  "bin": {
+    "gdpr-check": "cli/gdpr-check.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "sync": "node scripts/sync-core.js",
+    "test": "node scripts/sync-core.js && node core/test.js",
+    "start": "node web/server.js",
+    "scan:code": "node cli/gdpr-check.js code .",
+    "package:vscode": "npm run sync && node scripts/package-vscode.js",
+    "package:chrome": "npm run sync && cd chrome-extension && mkdir -p ../dist && zip -r ../dist/gdpr-chrome-extension.zip . -x '*.DS_Store'",
+    "build": "node scripts/sync-core.js && node scripts/build-site.js",
+    "og": "python3 scripts/make-og.py",
+    "store-assets": "python3 scripts/make-store-assets.py && python3 scripts/make-vscode-preview.py",
+    "publish:openvsx": "npx --yes ovsx publish dist/gdpr-compliance-checker-*.vsix -p $OVSX_PAT",
+    "publish:vscode": "npx --yes @vscode/vsce publish --packagePath dist/gdpr-compliance-checker-*.vsix",
+    "lint": "eslint .",
+    "e2e": "npm run build && node --test --test-concurrency=1 tests/e2e.test.mjs",
+    "check": "npm test && npm run lint && npm run test:security && npm run e2e",
+    "icons": "python3 scripts/make-icons.py",
+    "test:security": "node --test tests/security.test.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "axe-core": "^4.14.1",
+    "eslint": "^9.39.5",
+    "globals": "^15.15.0",
+    "playwright-core": "^1.65.2"
+  }
+}

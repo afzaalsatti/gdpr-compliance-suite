@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://gdpr-check.example.com/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/cookie-checker/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/cookie-checker/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/cookie-check/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/cookie-checker/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/google-fonts-checker/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/google-fonts-checker/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/google-fonts-check/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/google-fonts-checker/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/gdpr-code-scanner/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/gdpr-code-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/dsgvo-code-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/gdpr-code-scanner/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/gdpr-checklist/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/gdpr-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/dsgvo-checkliste/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/gdpr-checklist/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/cookie-banner-generator/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/cookie-banner-generator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/cookie-banner-generator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/cookie-banner-generator/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/privacy-policy-generator/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/privacy-policy-generator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/impressum-generator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/privacy-policy-generator/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/data-breach-72-hours/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/data-breach-72-hours/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/datenpanne-72-stunden/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/data-breach-72-hours/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/gdpr-fine-calculator/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/gdpr-fine-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/dsgvo-bussgeld-rechner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/gdpr-fine-calculator/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/cookie-policy-generator/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/cookie-policy-generator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/cookie-richtlinie-generator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/cookie-policy-generator/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/records-of-processing-template/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/records-of-processing-template/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/verarbeitungsverzeichnis-vorlage/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/records-of-processing-template/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/data-processing-agreement-template/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/data-processing-agreement-template/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/av-vertrag-vorlage/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/data-processing-agreement-template/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/gdpr-monitoring/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/gdpr-monitoring/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/dsgvo-monitoring/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/gdpr-monitoring/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/consent-mode-v2-checker/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/consent-mode-v2-checker/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/consent-mode-v2-check/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/consent-mode-v2-checker/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/de/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/de/cookie-check/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/cookie-checker/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/cookie-check/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/cookie-checker/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/de/google-fonts-check/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/google-fonts-checker/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/google-fonts-check/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/google-fonts-checker/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/de/dsgvo-code-scanner/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/gdpr-code-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/dsgvo-code-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/gdpr-code-scanner/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/de/dsgvo-checkliste/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/gdpr-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/dsgvo-checkliste/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/gdpr-checklist/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/de/cookie-banner-generator/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/cookie-banner-generator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/cookie-banner-generator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/cookie-banner-generator/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/de/impressum-generator/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/privacy-policy-generator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/impressum-generator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/privacy-policy-generator/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/de/datenpanne-72-stunden/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/data-breach-72-hours/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/datenpanne-72-stunden/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/data-breach-72-hours/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/de/dsgvo-bussgeld-rechner/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/gdpr-fine-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/dsgvo-bussgeld-rechner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/gdpr-fine-calculator/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/de/cookie-richtlinie-generator/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/cookie-policy-generator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/cookie-richtlinie-generator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/cookie-policy-generator/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/de/verarbeitungsverzeichnis-vorlage/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/records-of-processing-template/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/verarbeitungsverzeichnis-vorlage/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/records-of-processing-template/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/de/av-vertrag-vorlage/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/data-processing-agreement-template/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/av-vertrag-vorlage/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/data-processing-agreement-template/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/de/dsgvo-monitoring/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/gdpr-monitoring/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/dsgvo-monitoring/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/gdpr-monitoring/"/>
+  </url>
+  <url>
+    <loc>https://gdpr-check.example.com/de/consent-mode-v2-check/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gdpr-check.example.com/consent-mode-v2-checker/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gdpr-check.example.com/de/consent-mode-v2-check/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gdpr-check.example.com/consent-mode-v2-checker/"/>
+  </url>
+</urlset>

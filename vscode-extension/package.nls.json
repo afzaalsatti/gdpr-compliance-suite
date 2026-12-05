@@ -1,0 +1,16 @@
+{
+  "cmd.scanWorkspace": "Scan Workspace",
+  "cmd.scanFile": "Scan Current File",
+  "cmd.dataInventory": "Generate Data Inventory (Art. 30 RoPA draft)",
+  "cmd.privacyPolicy": "Generate Privacy Policy Template",
+  "cmd.cookieBanner": "Generate Cookie Consent Banner",
+  "cmd.impressum": "Generate Impressum (DE)",
+  "cmd.dsar": "Generate Data Subject Request Template",
+  "cmd.clear": "Clear Diagnostics",
+  "cfg.enable": "Analyse files automatically when opened or edited.",
+  "cfg.minSeverity": "Lowest severity shown in the Problems panel.",
+  "cfg.analyzeOnType": "Re-analyse while typing (debounced). Otherwise only on open/save.",
+  "cfg.exclude": "Glob patterns excluded from workspace scans (node_modules, dist, build, .git… are always excluded).",
+  "cfg.maxFiles": "Maximum number of files per workspace scan.",
+  "cfg.title": "GDPR Compliance Checker"
+}

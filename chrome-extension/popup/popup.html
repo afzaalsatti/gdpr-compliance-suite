@@ -1,0 +1,65 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>GDPR Compliance Checker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="../icons/icon32.png" alt="" width="22" height="22"> GDPR Check</div>
+    <div class="head-actions">
+      <label class="sr" for="region" data-i18n="rules">Rules</label>
+      <select id="region" title="Which rules to apply" data-i18n-title="rulesTitle">
+        <option value="EU" data-i18n="rulesEU">EU rules</option>
+        <option value="DE" data-i18n="rulesDE">Germany and Austria</option>
+      </select>
+      <button id="openTab" class="icon-btn" title="Open this report in a tab" aria-label="Open this report in a tab" data-i18n-title="openTab" data-i18n-aria="openTab">⤢</button>
+    </div>
+  </header>
+
+  <section id="summary" class="summary" hidden>
+    <div class="score" id="score" aria-live="polite"><span id="grade" hidden></span><small id="scoreNum" hidden></small></div>
+    <div class="meta">
+      <div class="url" id="url"></div>
+      <div class="counts" id="counts"></div>
+      <div class="mode" id="mode"></div>
+    </div>
+  </section>
+
+  <div class="actions">
+    <button id="scan" class="primary" data-i18n="scanAgain">Scan again</button>
+    <button id="fresh" data-i18n="freshScan" data-i18n-title="freshTitle" title="Deletes this site's cookies and storage, reloads it, and checks what loads before you consent">Fresh scan</button>
+    <div class="menu">
+      <button id="exportBtn" disabled data-i18n="export" aria-haspopup="menu" aria-expanded="false" aria-controls="exportMenu">Export ▾</button>
+      <div class="menu-list" id="exportMenu" role="menu" hidden>
+        <button role="menuitem" data-export="md" data-i18n="exportMd">Markdown report</button>
+        <button role="menuitem" data-export="json">JSON</button>
+        <button role="menuitem" data-export="copy" data-i18n="exportCopy">Copy Markdown</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="status" class="status" role="status" aria-live="polite" data-i18n="openSite">Open a website to check it.</div>
+
+  <div class="tabs" id="tabs" role="tablist" aria-label="Report" hidden>
+    <button role="tab" id="t-issues" aria-controls="p-issues" aria-selected="true" data-tab="issues" class="active"><span data-i18n="tabProblems">Problems</span> <span id="c-issues"></span></button>
+    <button role="tab" id="t-trackers" aria-controls="p-trackers" aria-selected="false" tabindex="-1" data-tab="trackers"><span data-i18n="tabServices">Services</span> <span id="c-trackers"></span></button>
+    <button role="tab" id="t-cookies" aria-controls="p-cookies" aria-selected="false" tabindex="-1" data-tab="cookies"><span data-i18n="tabCookies">Cookies</span> <span id="c-cookies"></span></button>
+    <button role="tab" id="t-network" aria-controls="p-network" aria-selected="false" tabindex="-1" data-tab="network"><span data-i18n="tabServers">Servers</span> <span id="c-network"></span></button>
+    <button role="tab" id="t-passed" aria-controls="p-passed" aria-selected="false" tabindex="-1" data-tab="passed"><span data-i18n="tabPassed">Passed</span> <span id="c-passed"></span></button>
+  </div>
+
+  <main>
+    <div class="panel" role="tabpanel" aria-labelledby="t-issues" tabindex="0" id="p-issues"></div>
+    <div class="panel" role="tabpanel" aria-labelledby="t-trackers" tabindex="0" id="p-trackers" hidden></div>
+    <div class="panel" role="tabpanel" aria-labelledby="t-cookies" tabindex="0" id="p-cookies" hidden></div>
+    <div class="panel" role="tabpanel" aria-labelledby="t-network" tabindex="0" id="p-network" hidden></div>
+    <div class="panel" role="tabpanel" aria-labelledby="t-passed" tabindex="0" id="p-passed" hidden></div>
+  </main>
+
+  <footer data-i18n="footer">Automated checks, not legal advice. For the cleanest fresh scan, allow the extension in Incognito.</footer>
+  <script src="../lib/gdpr-core.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

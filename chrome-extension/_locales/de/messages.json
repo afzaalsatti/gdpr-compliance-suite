@@ -1,0 +1,182 @@
+{
+  "appName": {
+    "message": "DSGVO & Cookie Check – Consent, Google Fonts, Tracker"
+  },
+  "appShortName": {
+    "message": "DSGVO Check"
+  },
+  "appDesc": {
+    "message": "Website auf DSGVO-Probleme prüfen: Tracking vor Einwilligung, Cookies, Google Fonts, YouTube-Einbindungen und US-Übermittlungen."
+  },
+  "actionTitle": {
+    "message": "Diese Seite auf DSGVO-Probleme prüfen"
+  },
+  "rules": {
+    "message": "Regeln"
+  },
+  "rulesTitle": {
+    "message": "Welche Regeln gelten"
+  },
+  "rulesEU": {
+    "message": "EU-Regeln"
+  },
+  "rulesDE": {
+    "message": "Deutschland und Österreich"
+  },
+  "openTab": {
+    "message": "Bericht in einem Tab öffnen"
+  },
+  "scanAgain": {
+    "message": "Erneut prüfen"
+  },
+  "freshScan": {
+    "message": "Frisch prüfen"
+  },
+  "freshTitle": {
+    "message": "Löscht Cookies und Speicher der Seite, lädt sie neu und prüft, was vor der Einwilligung lädt"
+  },
+  "freshConfirm": {
+    "message": "Bestätigen (meldet ab)"
+  },
+  "export": {
+    "message": "Export ▾"
+  },
+  "exportMd": {
+    "message": "Markdown-Bericht"
+  },
+  "exportJson": {
+    "message": "JSON"
+  },
+  "exportCopy": {
+    "message": "Markdown kopieren"
+  },
+  "openSite": {
+    "message": "Öffnen Sie eine Website, um sie zu prüfen."
+  },
+  "tabProblems": {
+    "message": "Probleme"
+  },
+  "tabServices": {
+    "message": "Dienste"
+  },
+  "tabCookies": {
+    "message": "Cookies"
+  },
+  "tabServers": {
+    "message": "Server"
+  },
+  "tabPassed": {
+    "message": "Bestanden"
+  },
+  "footer": {
+    "message": "Automatische Prüfung, keine Rechtsberatung. Für den saubersten Frisch-Scan die Erweiterung im Inkognito-Modus erlauben."
+  },
+  "checking": {
+    "message": "Prüfe…"
+  },
+  "stillLoading": {
+    "message": "Seite lädt noch, prüfe den bisherigen Stand…"
+  },
+  "noTab": {
+    "message": "Kein Tab zum Prüfen."
+  },
+  "onlyWeb": {
+    "message": "Nur Websites (http oder https) lassen sich prüfen. Öffnen Sie eine Website und klicken Sie erneut auf das Symbol."
+  },
+  "clearing": {
+    "message": "Lösche Seitendaten und lade neu…"
+  },
+  "waitLate": {
+    "message": "Seite geladen, warte auf nachladende Skripte (4 s)…"
+  },
+  "modeFresh": {
+    "message": "Frischer Besuch, vor jeder Einwilligung."
+  },
+  "modeSession": {
+    "message": "Ihre aktuelle Sitzung, frühere Einwilligungen können gelten. Für eine saubere Prüfung „Frisch prüfen“ nutzen."
+  },
+  "noProblems": {
+    "message": "Die automatischen Prüfungen haben keine Probleme gefunden."
+  },
+  "noServices": {
+    "message": "Keine bekannten Drittanbieter gefunden."
+  },
+  "noCookies": {
+    "message": "Keine Cookies gefunden."
+  },
+  "noRequests": {
+    "message": "Keine Anfragen an fremde Server."
+  },
+  "noPassed": {
+    "message": "Noch keine Prüfung bestanden."
+  },
+  "howToFix": {
+    "message": "So beheben: "
+  },
+  "copied": {
+    "message": "Markdown in die Zwischenablage kopiert."
+  },
+  "thService": {
+    "message": "Dienst"
+  },
+  "thCategory": {
+    "message": "Kategorie"
+  },
+  "thVendor": {
+    "message": "Anbieter"
+  },
+  "thTransfer": {
+    "message": "Übermittlung"
+  },
+  "thName": {
+    "message": "Name"
+  },
+  "thDomain": {
+    "message": "Domain"
+  },
+  "thExpires": {
+    "message": "Laufzeit"
+  },
+  "thHost": {
+    "message": "Server"
+  },
+  "thReq": {
+    "message": "Anfr."
+  },
+  "session": {
+    "message": "Sitzung"
+  },
+  "days": {
+    "message": "T"
+  },
+  "errBlocked": {
+    "message": "Chrome erlaubt Erweiterungen nicht, diese Seite zu lesen (Browserseiten, Web Store, manche PDFs). Öffnen Sie eine normale Website."
+  },
+  "errClosed": {
+    "message": "Der Tab wurde geschlossen. Öffnen Sie die Website erneut."
+  },
+  "errChanged": {
+    "message": "Die Seite hat sich während der Prüfung geändert. Warten Sie, bis sie geladen ist, und prüfen Sie erneut."
+  },
+  "errFile": {
+    "message": "Für lokale Dateien in chrome://extensions „Zugriff auf Datei-URLs zulassen“ aktivieren."
+  },
+  "scanFailed": {
+    "message": "Prüfung fehlgeschlagen: "
+  },
+  "sev_critical": {
+    "message": "Kritisch"
+  },
+  "sev_high": {
+    "message": "Hoch"
+  },
+  "sev_medium": {
+    "message": "Mittel"
+  },
+  "sev_low": {
+    "message": "Niedrig"
+  },
+  "sev_info": {
+    "message": "Hinweis"
+  }
+}

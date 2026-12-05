@@ -1,0 +1,34 @@
+# systemd unit: runs the server as an unprivileged, sandboxed service.
+[Unit]
+Description=GDPR Check web app
+After=network-online.target
+
+[Service]
+Environment=NODE_ENV=production PORT=8080 HOST=127.0.0.1 TRUST_PROXY=1
+WorkingDirectory=/opt/gdpr-compliance-suite
+ExecStart=/usr/bin/node web/server.js
+User=gdprcheck
+Group=gdprcheck
+Restart=on-failure
+# sandboxing
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=no
+SystemCallArchitectures=native
+CapabilityBoundingSet=
+MemoryMax=1G
+TasksMax=200
+# no logs of visitor data: the app does not log requests; keep journal output minimal
+StandardOutput=null
+
+[Install]
+WantedBy=multi-user.target
